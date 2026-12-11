@@ -314,7 +314,7 @@ function updateDashboard() {
   if (fill) setWidth(fill, overall.pct);
 
   // Keep screen-reader progress values synchronized with the visual bars.
-  $('.progress-bar-mini, .progress-bar-main').forEach(bar => {
+  $$('.progress-bar-mini, .progress-bar-main').forEach(bar => {
     bar.setAttribute('aria-valuenow', overall.pct);
     bar.setAttribute('aria-valuetext', `${overall.pct}% complete`);
   });
@@ -619,7 +619,7 @@ function setupScrollSpy() {
     }
   }, { threshold: 0.25 });
 
-  $('.module-card').forEach(card => scrollSpyObserver.observe(card));
+  $$('.module-card').forEach(card => scrollSpyObserver.observe(card));
 }
 
 /* ============================================================
